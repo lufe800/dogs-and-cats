@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b132b" />
+    <meta name="description" content="Paseos y cuidado para perros y gatos en Pereira y Dosquebradas." />
+    <title>Dogs and Cats | Paseos en Pereira y Dosquebradas</title>
+    <link rel="icon" type="image/svg+xml" href="img/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="encabezado">
+      <div class="barra-contacto">
+        <div class="contenedor barra-contacto__contenido">
+          <span>Pereira y Dosquebradas</span>
+          <span>Atención todos los días · 7:00 a. m. – 7:00 p. m.</span>
+          <a href="/admin/">Panel de gestión</a>
+        </div>
+      </div>
+      <nav class="contenedor navegacion" aria-label="Navegación principal">
+        <a class="marca" href="#inicio" aria-label="Dogs and Cats, inicio"><img src="img/logo.svg" alt="Dogs and Cats" width="190" height="48" /></a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPrincipal"><span></span><span></span><span></span></button>
+        <div class="menu" id="menuPrincipal">
+          <a href="#servicios">Servicios</a>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#reserva">Reservar paseo</a>
+          <a class="boton boton--pequeno" href="/admin/">Administrar</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-label="Presentación Dogs and Cats">
+        <div class="contenedor carrusel" aria-roledescription="carrusel" aria-label="Servicios para mascotas">
+          <article class="hero__rejilla diapositiva diapositiva--activa" role="group" aria-roledescription="diapositiva" aria-label="1 de 3" aria-hidden="false">
+            <div class="hero__texto">
+              <span class="sobrelinea">PEREIRA · DOSQUEBRADAS</span>
+              <h1>Paseos felices,<br /><em>colitas tranquilas.</em></h1>
+              <p>Cuidado cercano y paseos a su ritmo para perros y gatos. Tú nos cuentas qué necesita; nosotros coordinamos su próxima salida.</p>
+              <div class="hero__acciones"><a class="boton" href="#servicios">Conoce los servicios</a><a class="enlace" href="#como-funciona">Cómo funciona <span aria-hidden="true">↓</span></a></div>
+              <p class="hero__nota">Paseos y visitas coordinados con el paseador que elijas.</p>
+            </div>
+            <div class="hero__foto"><img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1100&q=85" alt="Perro disfrutando un paseo al aire libre" fetchpriority="high" /><div class="hero__etiqueta"><span class="hero__punto"></span><span><strong>Un paseo pensado para él</strong><small>Con cariño, cuidado y buena compañía</small></span></div></div>
+          </article>
+          <article class="hero__rejilla diapositiva" role="group" aria-roledescription="diapositiva" aria-label="2 de 3" aria-hidden="true">
+            <div class="hero__texto"><span class="sobrelinea">PASEOS PARA PERROS</span><h2>Un paseo a<br /><em>su propio ritmo.</em></h2><p>Una salida individual o en grupo, elegida según su energía, su rutina y la compañía que disfruta.</p><div class="hero__acciones"><a class="boton" href="#servicio-individual" data-servicio="Paseo individual">Ver paseos para perros</a><a class="enlace" href="#servicio-grupal">Paseo grupal <span aria-hidden="true">→</span></a></div></div>
+            <div class="hero__foto"><img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=1100&q=85" alt="Perro caminando feliz junto a su cuidador" loading="lazy" /><div class="hero__etiqueta"><span class="hero__punto"></span><span><strong>Movimiento y compañía</strong><small>Rutas y horarios coordinados contigo</small></span></div></div>
+          </article>
+          <article class="hero__rejilla diapositiva" role="group" aria-roledescription="diapositiva" aria-label="3 de 3" aria-hidden="true">
+            <div class="hero__texto"><span class="sobrelinea">VISITAS PARA GATOS</span><h2>Su casa, su ritmo.<br /><em>Nosotros lo cuidamos.</em></h2><p>Una visita tranquila para acompañarlo, jugar y seguir las indicaciones que nos compartas.</p><div class="hero__acciones"><a class="boton" href="#visita-gatos" data-servicio="Visita para gatos">Conoce las visitas para gatos</a><a class="enlace" href="#servicios">Ver servicios <span aria-hidden="true">↓</span></a></div></div>
+            <div class="hero__foto"><img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=1100&q=85" alt="Gato descansando tranquilo en casa" loading="lazy" /><div class="hero__etiqueta"><span class="hero__punto"></span><span><strong>Atención en casa</strong><small>Cuidado paciente y familiar</small></span></div></div>
+          </article>
+          <div class="carrusel__controles" aria-label="Controles del carrusel">
+            <button class="carrusel__flecha" type="button" data-anterior aria-label="Diapositiva anterior">←</button>
+            <div class="carrusel__puntos" role="group" aria-label="Elegir diapositiva">
+              <button type="button" class="carrusel__punto activo" data-ir="0" aria-label="Ir a la diapositiva 1" aria-current="true"></button>
+              <button type="button" class="carrusel__punto" data-ir="1" aria-label="Ir a la diapositiva 2"></button>
+              <button type="button" class="carrusel__punto" data-ir="2" aria-label="Ir a la diapositiva 3"></button>
+            </div>
+            <button class="carrusel__flecha" type="button" data-siguiente aria-label="Diapositiva siguiente">→</button>
+            <span class="carrusel__estado" aria-live="polite"><span id="numeroDiapositiva">1</span> / 3</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="servicios seccion" id="servicios">
+        <div class="contenedor">
+          <div class="titulo-seccion">
+            <span class="sobrelinea">SERVICIOS</span>
+            <h2>Elige lo que mejor<br />le queda a <em>su día.</em></h2>
+            <p>Tres opciones claras para empezar. Al reservar, elige el servicio, el paseador y el horario.</p>
+          </div>
+          <div class="servicios__rejilla">
+            <article class="servicio" id="servicio-individual">
+              <span class="servicio__numero">01</span>
+              <h3>Paseo individual</h3>
+              <p>Un paseo dedicado, con atención a su energía, rutina y ritmo.</p>
+              <a class="enlace-servicio" href="#reserva" data-servicio="Paseo individual">Reservar paseo individual <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="servicio" id="servicio-grupal">
+              <span class="servicio__numero">02</span>
+              <h3>Paseo en grupo</h3>
+              <p>Una salida compartida para explorar, socializar y moverse con otros.</p>
+              <a class="enlace-servicio" href="#reserva" data-servicio="Paseo en grupo">Reservar paseo grupal <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="servicio" id="visita-gatos">
+              <span class="servicio__numero">03</span>
+              <h3>Visita para gatos</h3>
+              <p>Acompañamiento en casa, con juego y respeto por sus espacios.</p>
+              <a class="enlace-servicio" href="#reserva" data-servicio="Visita para gatos">Agendar visita para gato <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="proceso seccion" id="como-funciona">
+        <div class="contenedor proceso__rejilla">
+          <div class="titulo-seccion">
+            <span class="sobrelinea">FÁCIL Y DIRECTO</span>
+            <h2>Así empieza<br /><em>un buen paseo.</em></h2>
+          </div>
+          <ol class="pasos">
+            <li><span>1</span><div><h3>Completa la reserva</h3><p>Cuéntanos quién es tu mascota, qué servicio busca y cuándo lo necesita.</p></div></li>
+            <li><span>2</span><div><h3>La mascota y la cita quedan registradas</h3><p>La solicitud aparece en la agenda para que el equipo pueda revisarla.</p></div></li>
+            <li><span>3</span><div><h3>Coordinamos contigo</h3><p>Confirmamos los detalles y nos preparamos para acompañar su paseo.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="reserva seccion" id="reserva">
+        <div class="contenedor reserva__rejilla">
+          <div class="reserva__intro">
+            <span class="sobrelinea">RESERVA UN PASEO</span>
+            <h2>Cuéntanos de<br /><em>tu compañero.</em></h2>
+            <p>Al enviar el formulario se crea el perfil de la mascota y una cita pendiente en la agenda.</p>
+            <p class="reserva__nota">La reserva se confirma cuando el equipo se pone en contacto contigo.</p>
+          </div>
+          <div class="formulario-caja">
+            <h3>Datos para coordinar</h3>
+            <form id="formularioReserva" novalidate>
+              <div class="formulario__rejilla">
+                <label>Nombre del dueño<input name="dueno" type="text" autocomplete="name" required minlength="2" /></label>
+                <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" required pattern="[0-9+() .-]{7,20}" /></label>
+                <label class="campo-ancho">Correo<input name="correo" type="email" autocomplete="email" required /></label>
+                <label>Nombre de la mascota<input name="mascota" type="text" required /></label>
+                <label>Raza<input name="raza" type="text" required /></label>
+                <label>Tipo<select name="tipo" required><option value="" disabled selected>Selecciona</option><option>Perro</option><option>Gato</option></select></label>
+                <label>Tamaño<select name="tamano" required><option value="" disabled selected>Selecciona</option><option>Pequeño</option><option>Mediano</option><option>Grande</option><option>No aplica</option></select></label>
+                <label>Edad (años)<input name="edad" type="number" min="0" max="40" step="1" required /></label>
+                <label>Servicio<select id="servicioReserva" name="servicio" required><option value="" disabled selected>Selecciona</option><option>Paseo individual</option><option>Paseo en grupo</option><option>Visita para gatos</option><option>Acompañamiento</option><option>Paseo educativo</option></select></label>
+                <label class="campo-ancho">Paseador<select name="paseador_id" required><option value="" disabled selected>Cargando paseadores…</option></select></label>
+                <label>Fecha<input name="fecha" type="date" required /></label>
+                <label>Hora<input name="hora" type="time" required /></label>
+                <label class="campo-ancho">Comentarios (opcional)<textarea name="comentarios" rows="3" placeholder="Cuidados, personalidad o indicaciones"></textarea></label>
+              </div>
+              <label class="aceptacion"><input type="checkbox" name="privacidad" required /><span>Autorizo el uso de estos datos para coordinar la reserva.</span></label>
+              <small class="error-formulario" id="errorPrivacidad" aria-live="polite"></small>
+              <button class="boton formulario__boton" type="submit" disabled>Registrar mascota y cita</button>
+              <p class="formulario__respuesta" id="respuestaFormulario" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor pie__contenido">
+        <a class="marca" href="#inicio"><img src="img/logo.svg" alt="Dogs and Cats" width="180" height="45" /></a>
+        <p>Paseos para perros y gatos en Pereira y Dosquebradas.</p>
+        <a href="/admin/">Administrar paseadores, mascotas y citas</a>
+        <span>© <span id="anio"></span> Dogs and Cats</span>
+      </div>
+    </footer>
+  </body>
+</html>

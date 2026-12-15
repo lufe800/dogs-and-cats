@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Panel para gestionar reservas, paseadores, mascotas y citas de Dogs and Cats" />
+    <title>Administración | Dogs and Cats</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="admin-header">
+      <div class="admin-header__contenido">
+        <div><p class="admin-eyebrow">DOGS AND CATS · PEREIRA Y DOSQUEBRADAS</p><h1>Panel de administración</h1></div>
+        <a class="enlace-sitio" href="/dogs-and-cats/">← Volver al sitio</a>
+      </div>
+      <nav class="admin-nav" aria-label="Secciones del panel">
+        <a href="#titulo-citas">Agenda de citas y reservas</a>
+        <a href="#titulo-paseadores">Paseadores</a>
+        <a href="#titulo-mascotas">Mascotas</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="flujo-info" aria-labelledby="titulo-flujo">
+        <span class="seccion-eyebrow">UNA SOLA AGENDA</span>
+        <h2 id="titulo-flujo">Cada reserva crea una mascota y una cita</h2>
+        <p>Las solicitudes del formulario del sitio aparecen directamente en la agenda de citas, con sus datos de contacto, servicio y horario. Desde ahí puedes cambiar el estado, editar o eliminar.</p>
+        <a href="#titulo-citas">Ir a la agenda de citas ↓</a>
+      </section>
+
+      <section aria-labelledby="titulo-paseadores">
+        <div class="seccion-titulo"><div><span class="seccion-eyebrow">EQUIPO</span><h2 id="titulo-paseadores">Paseadores</h2></div><span class="seccion-ayuda">Agrega un paseador aquí; también puedes editarlo o eliminarlo desde su tarjeta.</span></div>
+
+        <form id="formPaseador">
+          <fieldset>
+            <legend>Datos del paseador</legend>
+            <label>
+              Nombre
+              <input id="paseadorNombre" autocomplete="name" required />
+            </label>
+            <label>
+              Teléfono
+              <input id="paseadorTelefono" type="tel" autocomplete="tel" required />
+            </label>
+            <label>
+              Zona
+              <input id="paseadorZona" required />
+            </label>
+            <label>
+              Precio
+              <input id="paseadorPrecio" type="number" min="1" required />
+            </label>
+            <button id="btnPaseador" type="submit">Guardar</button>
+          </fieldset>
+        </form>
+
+        <div id="paseadores" aria-live="polite"></div>
+      </section>
+
+      <section aria-labelledby="titulo-mascotas">
+        <div class="seccion-titulo"><div><span class="seccion-eyebrow">CLIENTES</span><h2 id="titulo-mascotas">Mascotas</h2></div><span class="seccion-ayuda">Gestiona los perfiles guardados.</span></div>
+
+        <form id="formMascota">
+          <fieldset>
+            <legend>Datos de la mascota</legend>
+            <label>
+              Nombre
+              <input id="mascotaNombre" required />
+            </label>
+            <label>
+              Raza
+              <input id="mascotaRaza" required />
+            </label>
+            <label>
+              Edad
+              <input id="mascotaEdad" type="number" min="0" required />
+            </label>
+            <label>
+              Dueño
+              <input id="mascotaDueno" required />
+            </label>
+            <label>
+              Tipo
+              <select id="mascotaTipo" required><option value="Perro">Perro</option><option value="Gato">Gato</option></select>
+            </label>
+            <label>
+              Tamaño
+              <select id="mascotaTamano" required><option value="Pequeño">Pequeño</option><option value="Mediano" selected>Mediano</option><option value="Grande">Grande</option><option value="No aplica">No aplica</option></select>
+            </label>
+            <label>
+              Teléfono del dueño
+              <input id="mascotaTelefono" type="tel" />
+            </label>
+            <label>
+              Correo del dueño
+              <input id="mascotaCorreo" type="email" />
+            </label>
+            <button id="btnMascota" type="submit">Guardar</button>
+          </fieldset>
+        </form>
+
+        <div id="mascotas"></div>
+      </section>
+
+      <section aria-labelledby="titulo-citas">
+        <div class="seccion-titulo"><div><span class="seccion-eyebrow">AGENDA ÚNICA</span><h2 id="titulo-citas">Citas y reservas</h2></div><span class="seccion-ayuda">Aquí aparecen las citas creadas en el panel y las reservas del sitio, con su mascota y datos de contacto.</span></div>
+
+        <form id="formCita">
+          <fieldset>
+            <legend>Crear cita desde el panel (mascota ya registrada)</legend>
+            <label>
+              Mascota
+              <select id="citaMascota" required></select>
+            </label>
+            <label>
+              Paseador
+              <select id="citaPaseador" required></select>
+            </label>
+            <label>
+              Fecha
+              <input id="citaFecha" type="date" required />
+            </label>
+            <label>
+              Hora
+              <input id="citaHora" type="time" required />
+            </label>
+            <label>
+              Servicio
+              <select id="citaServicio" required><option>Paseo individual</option><option>Paseo en grupo</option><option>Visita para gatos</option><option>Acompañamiento</option><option>Paseo educativo</option></select>
+            </label>
+            <label>
+              Estado
+              <select id="citaEstado" required>
+                <option value="pendiente">Pendiente</option>
+                <option value="confirmada">Confirmada</option>
+                <option value="completada">Completada</option>
+                <option value="cancelada">Cancelada</option>
+              </select>
+            </label>
+            <label class="campo-ancho">
+              Comentarios
+              <input id="citaComentarios" />
+            </label>
+            <button id="btnCita" type="submit">Crear cita</button>
+          </fieldset>
+        </form>
+
+        <div id="citas"></div>
+      </section>
+    </main>
+
+    <footer></footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

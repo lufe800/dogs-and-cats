@@ -1,0 +1,23 @@
+# Entorno local de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Base de datos y archivos locales
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+*.log
+
+# Configuración local y archivos del asistente
+.aws/
+.codex/
+.agents/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
